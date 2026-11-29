@@ -2,7 +2,7 @@ import { test, expect, PASSWORD } from './fixtures.js';
 
 // false = mode cari bug (test problem_user akan gagal)
 // true  = setelah bug dicatat, supaya pipeline hijau
-const TANDAI_BUG_DIKETAHUI = false;
+const TANDAI_BUG_DIKETAHUI = true;
 
 const users = ['standard_user', 'problem_user'];
 
